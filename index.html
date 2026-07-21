@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exotic site</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/fb74cbc232.js" crossorigin="anonymous"></script>
+</head>
+    <style>
+        @font-face {
+            font-family: "GeistPixel";
+            src: url("/fonts/GeistPixel.ttf") format("truetype")
+        }
+
+        body {
+            font-family: "GeistPixel";
+        }
+
+        span {
+            font-size: 30px;
+            font-weight: bolder;
+            gap: 0px;
+        }
+
+        a {
+            font-size: 18px;
+        }
+
+        p {
+            font-size: 24px;
+        }
+
+        h1{ font-size: clamp(2.5rem, 6vw, 75px); }
+        .right-hero h2 { font-size: clamp(1.5rem, 4vw, 50px); color: orange; }
+    </style>
+</head>
+<body>
+    <div class="top-nav" id="sticky-nav">
+        <div class="top-left">
+            <a href="#hero">
+                <img src="/icon/web_icon.png" style="width: 50px; height: 50px" alt="scroll to top">
+            </a>
+            <div class="space" style="display: flex; flex-direction: row;">
+                <span style="color: rgb(32, 32, 32);">MEADOW</span>
+                <span style="color: orange;">PAW</span>
+            </div>
+        </div>
+        <div class="top-middle">
+            <a href="#footer">About us</a>
+            <a href="#products">Products</a>
+            <a href="#trainers">Trainer</a>
+            <a href="#how">How it's work</a>
+            <a href="#FAQ">FAQ</a>
+        </div>
+        <div class="top-right">
+            <a href="#adopt" class="adopt-button">
+                <i class="fa-solid fa-heart"></i> Get your own pet
+            </a>
+        </div>
+    </div>
+    <div class="hero" id="hero">
+        <div class="left-hero">
+            <h1>Don't let your buddy</h1>
+            <h2>wait any longer</h2>
+                <div class="double-btn">
+                    <button class="left-btn">Meet our trainers </button>
+                    <button class="right-btn">See more about us</button>
+                </div>
+        </div>
+        <div class="right-hero">
+            <img src="images/raccoon-nobg.png" class="raccoon">
+            <img src="images/hussai.png" class="husky">
+            <img src="images/bunny.png" class="bunny">
+        </div>
+    </div>
+    <div class="adopt" id="adopt">
+        <span class="a1"></span>
+        <span class="a2" style="margin-left: 5px;">Every animal is health-checked and vaccinated</span>
+        <span class="content">
+            <div class="l">
+                <div class="card">
+                    <img class="img-border" src="/images/panda.png">
+                    <h3>???</h3>
+                    <p>He isn't destinate to be dragon warrior. Due to lack of skills</p>
+                    <button>enquire about adoption</button>
+                </div>
+            </div>
+            <div class="c">
+                <div class="card">
+                    <img class="img-border" src="/images/kim.png" >
+                    <h3>Kim</h3>
+                    <p>Female fox doesn't loyal to their mate, She could dump your lil guy any moment she want.</p>
+                    <button>enquire about adoption</button>
+                </div>
+            </div>
+            <div class="r">
+                <div class="card">
+                    <img class="img-border" src="/images/diamond.png">
+                    <h3>Diamond</h3>
+                    <p>Emotional support raccoon currently working at BU-cafe.</p>
+                    <button>enquire about adoption</button>
+                </div>
+            </div>
+        </span>
+        <span class="a3" style="display: flex; justify-content: center;">
+            <a href="hussai" style="font-size: 16px; color: rgb(20, 20, 20); margin-top: 8px;">view all avaliable animals(+50)</a>
+        </span>
+    </div>
+    <div class="products" id="products">
+        <span class="prod-top">top</span>
+        <div class="prod-left">left</div>
+        <div class="prod-right">right</div>
+        <div class="prod-hex">
+            <div class="upper-hex">
+                <div class="hex-cards">Animal Bed</div>
+                <div class="hex-cards">Chewing Toys</div>
+                <div class="hex-cards">Pet Cloths</div>
+            </div>
+            <div class="lower-hex">
+                <div class="hex-cards">Plushie</div>
+                <div class="hex-cards">Foods</div>
+                <div class="hex-cards">Medicine kit</div>
+            </div>
+        </div>
+        <span class="prod-foot">foot</span>
+    </div>
+    <div class="trainers" id="trainers">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+    </div>
+    <div class="story">
+    </div>
+    <div class="how" id="how"></div>
+    <div class="FAQ" id="FAQ"></div>
+    <div class="CTA">
+        <span class="top-cta">
+            <p class="cta-tag" style="font-size: 16px; text-align: center;">FREE BEGINNER GUILD</p>
+        </span>
+        <span class="center-cta">
+            <span>Never adopt a furry friend?</span><br>
+            <span>That's alright we got everything you need to know here.</span><br>
+            <small>"The complete first time owner handbook"</small>
+            <div class="ctn-input">
+                <input class="input" type="text">
+                <button class="send-guild">send me a guild -></button>
+            </div>
+        </span>
+        <span class="footer-cta">footer</span>
+    </div>
+    <div class="footer" id="footer">
+        <div class="st-col" style="display: flex; flex-direction: column;">
+            <div class="st-header" style="display: flex; flex-direction: row;">
+                <h3>MEADOW</h3>
+                <h3 style="color: orange;">PAW</h3>
+            </div>
+            <br>
+            <p>Adopt, shop, and train — everything your exotic pet needs, in one place.</p>
+        </div>
+        <div class="nd-col">
+            <h3>ADOPT</h3><br>
+            <p>Browse all pets</p>
+            <p>Reptiles</p>
+            <p>Mammals</p>
+            <p>Parrot and birds</p>
+        </div>
+        <div class="rd-col">
+            <h3>SHOP</h3><br>
+            <p>Habitat kits</p>
+            <p>Food & nutrition</p>
+            <p>Enrichment toys</p>
+            <p>Health & first-aid</p>
+        </div>
+        <div class="th-col">
+            <h3>SUPPORT</h3><br>
+            <p>Find a trainer</p>
+            <p>Pet hotel</p>
+            <p>Care guides</p>
+            <p>Returns policy</p>
+        </div>
+    </div>
+</body>
+</html>
