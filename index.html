@@ -39,9 +39,9 @@
     <div class="top-nav" id="sticky-nav">
         <div class="top-left">
             <a href="#hero">
-                <img src="/icon/web_icon.png" style="width: 50px; height: 50px" alt="scroll to top">
+                <img src="/icon/web_icon.png" style="width: 50px; height: 50px" alt="scroll to top" loading="lazy">
             </a>
-            <div class="space" style="display: flex; flex-direction: row;">
+            <div class="space" style="display: flex; flex-direction: row; cursor: default;">
                 <span style="color: rgb(32, 32, 32);">MEADOW</span>
                 <span style="color: orange;">PAW</span>
             </div>
@@ -69,9 +69,9 @@
                 </div>
         </div>
         <div class="right-hero">
-            <img src="images/raccoon-nobg.png" class="raccoon">
-            <img src="images/hussai.png" class="husky">
-            <img src="images/bunny.png" class="bunny">
+            <img src="images/raccoon-nobg.png" class="raccoon" loading="lazy">
+            <img src="images/hussai.png" class="husky" loading="lazy">
+            <img src="images/bunny.png" class="bunny" loading="lazy">
         </div>
     </div>
     <div class="adopt" id="adopt">
@@ -80,26 +80,26 @@
         <span class="content">
             <div class="l">
                 <div class="card">
-                    <img class="img-border" src="/images/panda.png">
+                    <img class="img-border" src="/images/panda.png" loading="lazy"><br>
                     <h3>???</h3>
-                    <p>He isn't destinate to be dragon warrior. Due to lack of skills</p>
-                    <button>enquire about adoption</button>
+                    <p>He isn't destinate to be dragon warrior. Due to lack of skills.</p>
+                    <button class="card-btn">enquire about adoption</button>
                 </div>
             </div>
             <div class="c">
                 <div class="card">
-                    <img class="img-border" src="/images/kim.png" >
+                    <img class="img-border" src="/images/kim.png" loading="lazy"><br>
                     <h3>Kim</h3>
                     <p>Female fox doesn't loyal to their mate, She could dump your lil guy any moment she want.</p>
-                    <button>enquire about adoption</button>
+                    <button class="card-btn">enquire about adoption</button>
                 </div>
             </div>
             <div class="r">
                 <div class="card">
-                    <img class="img-border" src="/images/diamond.png">
+                    <img class="img-border" src="/images/diamond.png" loading="lazy"><br>
                     <h3>Diamond</h3>
                     <p>Emotional support raccoon currently working at BU-cafe.</p>
-                    <button>enquire about adoption</button>
+                    <button class="card-btn">enquire about adoption</button>
                 </div>
             </div>
         </span>
@@ -126,30 +126,59 @@
         <span class="prod-foot">foot</span>
     </div>
     <div class="trainers" id="trainers">
-        <div>1</div>
-        <div>2</div>
-        <div>3</div>
+        <div class="train-top">
+            <i class="fa-solid fa-fire" style="font-size: 3.5rem; color: rgb(255, 123, 0);"></i>
+            <h1>Trending trainer</h1>
+        </div>
+        <div class="train-center">
+            <div class="card">
+                <img class="img-border"><br>
+                <h3>EVELYN WHITE</h3><br>
+                <p>happy birth day</p>
+                <button class="card-btn">hire</button>
+            </div>
+            <div class="card">
+                <img class="img-border"><br>
+                <h3>Jimmothy</h3><br>
+                <p>happy birth day</p>
+                <button class="card-btn">hire</button>
+            </div>
+            <div class="card">
+                <img class="img-border"><br>
+                <h3>NOAH BROWN</h3><br>
+                <p>happy birth day</p>
+                <button class="card-btn">hire</button>
+            </div>
+        </div>
+        <div class="train-bottom">
+            <h1>footer</h1>
+        </div>
     </div>
     <div class="story">
     </div>
     <div class="how" id="how"></div>
-    <div class="FAQ" id="FAQ"></div>
+    <div class="FAQ" id="FAQ">
+        <div class="faq-right"></div>
+        <div class="faq-left"></div>
+    </div>
     <div class="CTA">
         <span class="top-cta">
-            <p class="cta-tag" style="font-size: 16px; text-align: center;">FREE BEGINNER GUILD</p>
+        <p class="cta-tag" style="font-size: 16px; text-align: center;">FREE BEGINNER GUILD</p>
         </span>
         <span class="center-cta">
-            <span>Never adopt a furry friend?</span><br>
-            <span>That's alright we got everything you need to know here.</span><br>
+            <span style="font-size: 52px; color: orange;">Never adopt a furry friend?</span><br>
+            <span style="font-size: 38px;">That's alright we got everything you need to know here.</span><br>
             <small>"The complete first time owner handbook"</small>
+        </span>
+        <span class="footer-cta">
             <div class="ctn-input">
-                <input class="input" type="text">
+                <input class="input" type="text" placeholder="Enter your email...">
                 <button class="send-guild">send me a guild -></button>
             </div>
         </span>
-        <span class="footer-cta">footer</span>
     </div>
     <div class="footer" id="footer">
+        <div class="z-col"></div>
         <div class="st-col" style="display: flex; flex-direction: column;">
             <div class="st-header" style="display: flex; flex-direction: row;">
                 <h3>MEADOW</h3>
