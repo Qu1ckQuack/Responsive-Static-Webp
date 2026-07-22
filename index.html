@@ -17,21 +17,6 @@
             font-family: "GeistPixel";
         }
 
-        span {
-            font-size: 30px;
-            font-weight: bolder;
-            gap: 0px;
-        }
-
-        a {
-            font-size: 18px;
-        }
-
-        p {
-            font-size: 24px;
-        }
-
-        h1{ font-size: clamp(2.5rem, 6vw, 75px); }
         .right-hero h2 { font-size: clamp(1.5rem, 4vw, 50px); color: orange; }
     </style>
 </head>
@@ -42,8 +27,8 @@
                 <img src="/icon/web_icon.png" style="width: 50px; height: 50px" alt="scroll to top" loading="lazy">
             </a>
             <div class="space" style="display: flex; flex-direction: row; cursor: default;">
-                <span style="color: rgb(32, 32, 32);">MEADOW</span>
-                <span style="color: orange;">PAW</span>
+                <h1 style="color: rgb(32, 32, 32);">MEADOW</h1>
+                <h1 style="color: orange;">PAW</h1>
             </div>
         </div>
         <div class="top-middle">
@@ -64,7 +49,7 @@
             <h1>Don't let your buddy</h1>
             <h2>wait any longer</h2>
                 <div class="double-btn">
-                    <button class="left-btn">Meet our trainers </button>
+                    <button class="left-btn" id="left">Meet our trainers </button>
                     <button class="right-btn">See more about us</button>
                 </div>
         </div>
@@ -81,7 +66,7 @@
             <div class="l">
                 <div class="card">
                     <img class="img-border" src="/images/panda.png" loading="lazy"><br>
-                    <h3>???</h3>
+                    <h3>???</h3><br>
                     <p>He isn't destinate to be dragon warrior. Due to lack of skills.</p>
                     <button class="card-btn">enquire about adoption</button>
                 </div>
@@ -89,7 +74,7 @@
             <div class="c">
                 <div class="card">
                     <img class="img-border" src="/images/kim.png" loading="lazy"><br>
-                    <h3>Kim</h3>
+                    <h3>Kim</h3><br>
                     <p>Female fox doesn't loyal to their mate, She could dump your lil guy any moment she want.</p>
                     <button class="card-btn">enquire about adoption</button>
                 </div>
@@ -97,7 +82,7 @@
             <div class="r">
                 <div class="card">
                     <img class="img-border" src="/images/diamond.png" loading="lazy"><br>
-                    <h3>Diamond</h3>
+                    <h3>Diamond</h3><br>
                     <p>Emotional support raccoon currently working at BU-cafe.</p>
                     <button class="card-btn">enquire about adoption</button>
                 </div>
@@ -151,15 +136,22 @@
             </div>
         </div>
         <div class="train-bottom">
-            <h1>footer</h1>
         </div>
     </div>
     <div class="story">
     </div>
     <div class="how" id="how"></div>
     <div class="FAQ" id="FAQ">
-        <div class="faq-right"></div>
-        <div class="faq-left"></div>
+        <div class="faq-left">
+            <h1>FAQ</h1>
+        </div>
+        <div class="faq-right">
+            <div class="para-1"><i class="fa-solid fa-angle-right"></i>Param 1</div>
+            <div class="para-2"><i class="fa-solid fa-angle-right"></i>Param 2</div>
+            <div class="para-3"><i class="fa-solid fa-angle-right"></i>Param 3</div>
+            <div class="para-4"><i class="fa-solid fa-angle-right"></i>Param 4</div>
+            <div class="para-5"><i class="fa-solid fa-angle-right"></i>Param 5</div>
+        </div>
     </div>
     <div class="CTA">
         <span class="top-cta">
@@ -209,5 +201,6 @@
             <p>Returns policy</p>
         </div>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
