@@ -9,3 +9,15 @@ async function scippie(text) {
 }
 
 scippie(text);
+
+const button = document.querySelectorAll(".favorite-btn");
+
+button.forEach(button => {
+    button.addEventListener("click", () => {
+        const star = button.querySelector("#star");
+
+        console.log(star)
+        star.classList.toggle("faregular");
+        star.classList.toggle("fa-solid");
+    })
+})

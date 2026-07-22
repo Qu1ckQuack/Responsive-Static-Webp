@@ -5,7 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exotic site</title>
     <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/fb74cbc232.js" crossorigin="anonymous"></script>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
     <style>
         @font-face {
@@ -15,6 +17,7 @@
 
         body {
             font-family: "GeistPixel";
+            overflow-x: hidden;
         }
 
         .right-hero h2 { font-size: clamp(1.5rem, 4vw, 50px); color: orange; }
@@ -54,16 +57,24 @@
                 </div>
         </div>
         <div class="right-hero">
-            <img src="images/raccoon-nobg.png" class="raccoon" loading="lazy">
-            <img src="images/hussai.png" class="husky" loading="lazy">
-            <img src="images/bunny.png" class="bunny" loading="lazy">
+            <section class="animals">
+                <div class="box">
+                    <img src="images/hussai.png" class="husky" loading="lazy">
+                </div>
+                <div class="box">
+                    <img src="images/bunny.png" class="bunny" loading="lazy">
+                </div>
+                <div class="box">
+                    <img src="images/raccoon-nobg.png" class="raccoon" loading="lazy">
+                </div>
+            </section>
         </div>
     </div>
     <div class="adopt" id="adopt">
         <span class="a1"></span>
-        <span class="a2" style="margin-left: 5px;">Every animal is health-checked and vaccinated</span>
+        <h2 class="a2" style="margin-left: 5px; padding-left: 5px;">Every animal is health-checked and vaccinated</h2>
         <span class="content">
-            <div class="l">
+            <div class="adopt1">
                 <div class="card">
                     <img class="img-border" src="/images/panda.png" loading="lazy"><br>
                     <h3>???</h3><br>
@@ -71,7 +82,7 @@
                     <button class="card-btn">enquire about adoption</button>
                 </div>
             </div>
-            <div class="c">
+            <div class="adopt2">
                 <div class="card">
                     <img class="img-border" src="/images/kim.png" loading="lazy"><br>
                     <h3>Kim</h3><br>
@@ -79,7 +90,15 @@
                     <button class="card-btn">enquire about adoption</button>
                 </div>
             </div>
-            <div class="r">
+            <div class="adopt3">
+                <div class="card">
+                    <img class="img-border" src="/images/diamond.png" loading="lazy"><br>
+                    <h3>Diamond</h3><br>
+                    <p>Emotional support raccoon currently working at BU-cafe.</p>
+                    <button class="card-btn">enquire about adoption</button>
+                </div>
+            </div>
+            <div class="adopt4">
                 <div class="card">
                     <img class="img-border" src="/images/diamond.png" loading="lazy"><br>
                     <h3>Diamond</h3><br>
@@ -116,23 +135,38 @@
             <h1>Trending trainer</h1>
         </div>
         <div class="train-center">
-            <div class="card">
-                <img class="img-border"><br>
+            <div class="trainer-card">
+                <img class="trainer-img"><br>
                 <h3>EVELYN WHITE</h3><br>
                 <p>happy birth day</p>
-                <button class="card-btn">hire</button>
+                <div class="btn-wrapper">
+                    <button id="favorite" class="favorite-btn" title="Add to favorite list">
+                        <i id="star" class="fa-regular fa-star" style="font-size: 18px;"></i>
+                    </button>
+                    <button class="hire-btn">Hire</button>
+                </div>
             </div>
-            <div class="card">
-                <img class="img-border"><br>
+            <div class="trainer-card">
+                <img class="trainer-img"><br>
                 <h3>Jimmothy</h3><br>
                 <p>happy birth day</p>
-                <button class="card-btn">hire</button>
+                <div class="btn-wrapper">
+                    <button id="favorite" class="favorite-btn" title="Add to favorite list">
+                        <i id="star" class="fa-regular fa-star" style="font-size: 18px;" alt="add to faviorite"></i>
+                    </button>
+                    <button class="hire-btn">Hire</button>
+                </div>
             </div>
-            <div class="card">
-                <img class="img-border"><br>
+            <div class="trainer-card">
+                <img class="trainer-img"><br>
                 <h3>NOAH BROWN</h3><br>
                 <p>happy birth day</p>
-                <button class="card-btn">hire</button>
+                <div class="btn-wrapper">
+                    <button id="favorite" class="favorite-btn" title="Add to favorite list">
+                        <i id="star" class="fa-regular fa-star" style="font-size: 18px;"></i>
+                    </button>
+                    <button  class="hire-btn">Hire</button>
+                </div>
             </div>
         </div>
         <div class="train-bottom">
