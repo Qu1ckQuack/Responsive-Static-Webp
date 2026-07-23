@@ -17,7 +17,7 @@ button.forEach(button => {
         const star = button.querySelector("#star");
 
         console.log(star)
-        star.classList.toggle("faregular");
+        star.classList.toggle("fa-regular");
         star.classList.toggle("fa-solid");
     })
 })

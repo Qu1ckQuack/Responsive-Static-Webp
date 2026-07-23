@@ -8,7 +8,6 @@
     <link
         rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-</head>
     <style>
         @font-face {
             font-family: "GeistPixel";
@@ -20,33 +19,37 @@
             overflow-x: hidden;
         }
 
-        .right-hero h2 { font-size: clamp(1.5rem, 4vw, 50px); color: orange; }
     </style>
 </head>
 <body>
-    <div class="top-nav" id="sticky-nav">
-        <div class="top-left">
+    <div class="topnav" id="sticky-nav">
+        <div class="menu" title="menu">
+            <button class="fa-solid fa-bars" id="burger" style="font-size: 32px; cursor: pointer;"></button>
+        </div>
+        <div class="logo">
             <a href="#hero">
-                <img src="/icon/web_icon.png" style="width: 50px; height: 50px" alt="scroll to top" loading="lazy">
+                <img src="/icon/web_icon.png" style="width:45px; height: 45px;" title="scroll to the top" loading="lazy">
             </a>
             <div class="space" style="display: flex; flex-direction: row; cursor: default;">
                 <h1 style="color: rgb(32, 32, 32);">MEADOW</h1>
                 <h1 style="color: orange;">PAW</h1>
             </div>
         </div>
-        <div class="top-middle">
+        <div class="nav-btn">
             <a href="#footer">About us</a>
             <a href="#products">Products</a>
             <a href="#trainers">Trainer</a>
             <a href="#how">How it's work</a>
             <a href="#FAQ">FAQ</a>
         </div>
-        <div class="top-right">
+        <div class="blank"></div>
+        <div class="adopt-btn">
             <a href="#adopt" class="adopt-button">
                 <i class="fa-solid fa-heart"></i> Get your own pet
             </a>
         </div>
     </div>
+    <div></div>
     <div class="hero" id="hero">
         <div class="left-hero">
             <h1>Don't let your buddy</h1>
@@ -76,39 +79,43 @@
         <span class="content">
             <div class="adopt1">
                 <div class="card">
-                    <img class="img-border" src="/images/panda.png" loading="lazy"><br>
-                    <h3>???</h3><br>
-                    <p>He isn't destinate to be dragon warrior. Due to lack of skills.</p>
-                    <button class="card-btn">enquire about adoption</button>
+                    <div class="img-container">
+                        <img src="/images/panda.png" loading="lazy"><br>
+                    </div>
+                     <div class="text-box">
+                        <h3>???</h3>
+                        <p>He isn't destinate to be dragon warrior. Due to lack of skills.</p>
+                     </div>
+                     <button class="card-btn">enquire about adoption</button>
                 </div>
             </div>
             <div class="adopt2">
                 <div class="card">
-                    <img class="img-border" src="/images/kim.png" loading="lazy"><br>
-                    <h3>Kim</h3><br>
-                    <p>Female fox doesn't loyal to their mate, She could dump your lil guy any moment she want.</p>
+                    <div class="img-container">
+                        <img src="/images/kim.png" loading="lazy">
+                    </div>
+                    <div class="text-box">
+                        <h3>Kim</h3>
+                        <p>Female fox doesn't loyal to their mate, She could dump your lil guy any moment she want.</p>
+                    </div>
                     <button class="card-btn">enquire about adoption</button>
                 </div>
             </div>
             <div class="adopt3">
                 <div class="card">
-                    <img class="img-border" src="/images/diamond.png" loading="lazy"><br>
-                    <h3>Diamond</h3><br>
+                    <div class="img-container">
+                        <img src="/images/diamond.png" loading="lazy">
+                    </div>
+                    <div class="text-box">
+                    <h3>Diamond</h3>
                     <p>Emotional support raccoon currently working at BU-cafe.</p>
-                    <button class="card-btn">enquire about adoption</button>
-                </div>
-            </div>
-            <div class="adopt4">
-                <div class="card">
-                    <img class="img-border" src="/images/diamond.png" loading="lazy"><br>
-                    <h3>Diamond</h3><br>
-                    <p>Emotional support raccoon currently working at BU-cafe.</p>
+                    </div>
                     <button class="card-btn">enquire about adoption</button>
                 </div>
             </div>
         </span>
         <span class="a3" style="display: flex; justify-content: center;">
-            <a href="hussai" style="font-size: 16px; color: rgb(20, 20, 20); margin-top: 8px;">view all avaliable animals(+50)</a>
+            <a href="" style="font-size: 16px; color: rgb(20, 20, 20); margin-top: 8px;">view all avaliable animals(+50)</a>
         </span>
     </div>
     <div class="products" id="products">
@@ -143,7 +150,7 @@
                     <button id="favorite" class="favorite-btn" title="Add to favorite list">
                         <i id="star" class="fa-regular fa-star" style="font-size: 18px;"></i>
                     </button>
-                    <button class="hire-btn">Hire</button>
+                    <button class="hire-btn"><strong>Hire</strong></button>
                 </div>
             </div>
             <div class="trainer-card">
@@ -154,7 +161,7 @@
                     <button id="favorite" class="favorite-btn" title="Add to favorite list">
                         <i id="star" class="fa-regular fa-star" style="font-size: 18px;" alt="add to faviorite"></i>
                     </button>
-                    <button class="hire-btn">Hire</button>
+                    <button class="hire-btn"><strong>Hire</strong></button>
                 </div>
             </div>
             <div class="trainer-card">
@@ -165,7 +172,7 @@
                     <button id="favorite" class="favorite-btn" title="Add to favorite list">
                         <i id="star" class="fa-regular fa-star" style="font-size: 18px;"></i>
                     </button>
-                    <button  class="hire-btn">Hire</button>
+                    <button  class="hire-btn"><strong>Hire</strong></button>
                 </div>
             </div>
         </div>
@@ -199,7 +206,7 @@
         <span class="footer-cta">
             <div class="ctn-input">
                 <input class="input" type="text" placeholder="Enter your email...">
-                <button class="send-guild">send me a guild -></button>
+                <button class="send-guild">Send me a guild <i class="fa-solid fa-location-arrow"></i> </button>
             </div>
         </span>
     </div>
