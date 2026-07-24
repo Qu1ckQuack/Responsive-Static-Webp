@@ -24,11 +24,11 @@
 <body>
     <div class="topnav" id="sticky-nav">
         <div class="menu" title="menu">
-            <button class="fa-solid fa-bars" id="burger" style="font-size: 32px; cursor: pointer;"></button>
+            <button class="fa-solid fa-bars" id="burger" style="font-size: clamp(24px, calc(32px - 0.1vh), 32px); cursor: pointer;"></button>
         </div>
         <div class="logo">
             <a href="#hero">
-                <img src="/icon/web_icon.png" style="width:45px; height: 45px;" title="scroll to the top" loading="lazy">
+                <img src="/icon/web_icon.png" style="width: clamp(30px, calc(45px - 0.5vw), 45px); height: clamp(30px, calc(45px - 0.5vh), 45px);" title="scroll to the top" loading="lazy">
             </a>
             <div class="space" style="display: flex; flex-direction: row; cursor: default;">
                 <h1 style="color: rgb(32, 32, 32);">MEADOW</h1>
@@ -77,7 +77,6 @@
         <span class="a1"></span>
         <h2 class="a2" style="margin-left: 5px; padding-left: 5px;">Every animal is health-checked and vaccinated</h2>
         <span class="content">
-            <div class="adopt1">
                 <div class="card">
                     <div class="img-container">
                         <img src="/images/panda.png" loading="lazy"><br>
@@ -88,20 +87,16 @@
                      </div>
                      <button class="card-btn">enquire about adoption</button>
                 </div>
-            </div>
-            <div class="adopt2">
                 <div class="card">
                     <div class="img-container">
                         <img src="/images/kim.png" loading="lazy">
                     </div>
-                    <div class="text-box">
+                    <div class="text-box"">
                         <h3>Kim</h3>
-                        <p>Female fox doesn't loyal to their mate, She could dump your lil guy any moment she want.</p>
+                        <p style="text-align: justify;">Female fox doesn't loyal to their mate, She could dump your lil guy any moment she want.</p>
                     </div>
                     <button class="card-btn">enquire about adoption</button>
                 </div>
-            </div>
-            <div class="adopt3">
                 <div class="card">
                     <div class="img-container">
                         <img src="/images/diamond.png" loading="lazy">
@@ -112,7 +107,6 @@
                     </div>
                     <button class="card-btn">enquire about adoption</button>
                 </div>
-            </div>
         </span>
         <span class="a3" style="display: flex; justify-content: center;">
             <a href="" style="font-size: 16px; color: rgb(20, 20, 20); margin-top: 8px;">view all avaliable animals(+50)</a>
@@ -123,23 +117,18 @@
         <div class="prod-left">left</div>
         <div class="prod-right">right</div>
         <div class="prod-hex">
-            <div class="upper-hex">
                 <div class="hex-cards">Animal Bed</div>
                 <div class="hex-cards">Chewing Toys</div>
                 <div class="hex-cards">Pet Cloths</div>
-            </div>
-            <div class="lower-hex">
                 <div class="hex-cards">Plushie</div>
                 <div class="hex-cards">Foods</div>
                 <div class="hex-cards">Medicine kit</div>
-            </div>
         </div>
         <span class="prod-foot">foot</span>
     </div>
     <div class="trainers" id="trainers">
         <div class="train-top">
-            <i class="fa-solid fa-fire" style="font-size: 3.5rem; color: rgb(255, 123, 0);"></i>
-            <h1>Trending trainer</h1>
+            <h1><i class="fa-solid fa-fire" style="font-size: 3.5rem; color: rgb(255, 123, 0);"></i> Trending trainer</h1>
         </div>
         <div class="train-center">
             <div class="trainer-card">
@@ -187,21 +176,21 @@
             <h1>FAQ</h1>
         </div>
         <div class="faq-right">
-            <div class="para-1"><i class="fa-solid fa-angle-right"></i>Param 1</div>
-            <div class="para-2"><i class="fa-solid fa-angle-right"></i>Param 2</div>
-            <div class="para-3"><i class="fa-solid fa-angle-right"></i>Param 3</div>
-            <div class="para-4"><i class="fa-solid fa-angle-right"></i>Param 4</div>
-            <div class="para-5"><i class="fa-solid fa-angle-right"></i>Param 5</div>
+            <div class="para-1"><i class="fa-solid fa-angle-right"></i> Param 1</div>
+            <div class="para-2"><i class="fa-solid fa-angle-right"></i> Param 2</div>
+            <div class="para-3"><i class="fa-solid fa-angle-right"></i> Param 3</div>
+            <div class="para-4"><i class="fa-solid fa-angle-right"></i> Param 4</div>
+            <div class="para-5"><i class="fa-solid fa-angle-right"></i> Param 5</div>
         </div>
     </div>
     <div class="CTA">
         <span class="top-cta">
-        <p class="cta-tag" style="font-size: 16px; text-align: center;">FREE BEGINNER GUILD</p>
+        <p class="cta-tag" style="font-size: 24px; text-align: center;">FREE BEGINNER GUILD</p>
         </span>
         <span class="center-cta">
-            <span style="font-size: 52px; color: orange;">Never adopt a furry friend?</span><br>
-            <span style="font-size: 38px;">That's alright we got everything you need to know here.</span><br>
-            <small>"The complete first time owner handbook"</small>
+            <span style="font-size: 60px; color: orange;">Never adopt a furry friend?</span><br>
+            <span style="font-size: 48px;">That's alright we got everything you need to know here.</span><br>
+            <span style="font-size: 24px;">"The complete first time owner handbook"</span>
         </span>
         <span class="footer-cta">
             <div class="ctn-input">
@@ -211,7 +200,7 @@
         </span>
     </div>
     <div class="footer" id="footer">
-        <div class="z-col"></div>
+        <!-- <div class="z-col"></div> -->
         <div class="st-col" style="display: flex; flex-direction: column;">
             <div class="st-header" style="display: flex; flex-direction: row;">
                 <h3>MEADOW</h3>
