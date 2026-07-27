@@ -136,9 +136,9 @@
     background-color: rgb(98, 98, 98);
 }
 
-.btn-wrapper {
+/* .btn-wrapper {
     margin-top: 200px;
-}
+} */
 
 .favorite-btn {
     background-color: lightgray;
@@ -154,7 +154,7 @@
     background-color: orange;
     color: rgb(20, 20, 20);
     font-size: var(--fs-button);
-    width: 250px;
+    width: 325px;
     height: 50px;
     border-radius: 5px;
     margin-top: auto;
@@ -204,7 +204,7 @@
     height: min(100%, 45px);
     display: grid;
     grid-auto-flow: column;
-    grid-template-columns:0.1fr 0.5fr 4fr 0.1fr 1fr;
+    grid-template-columns:0.1fr 0.5fr 3fr auto auto;
     padding: 5px 0px;
     justify-content: center;
     align-items: center;
@@ -214,6 +214,7 @@
     order: 1;
     padding-left: 10px;
     justify-content: center;
+    z-index: 999;
 }
 
 .logo {
@@ -235,6 +236,7 @@
     gap: 0;
     font-size: var(--fs-a);
     order: 3;
+    margin-left: 90px;
 }
 
 .nav-btn > * {
@@ -260,6 +262,42 @@
     justify-content: end;
     aspect-ratio: 64/9;
     order: 5;
+}
+
+/* hidden sidebar */
+.sidebar {
+    display: none;
+    text-align: center;
+    position: fixed;
+    overflow: hidden;
+    inset: 0;
+    top: 0;
+    left: -70rem;
+    background: #333;
+    padding-top: 65px;
+    z-index: 888;
+}
+
+.sidebar.active {
+    left: 0;
+    width: clamp(225px, 20vw, 25vw);
+    transition: left 0.3s ease;
+}
+
+.side-menu > * {
+    display: block;
+    color: white;
+    text-decoration: none;
+    min-width: 0;
+    width: clamp(200px, 20vw, 20vw);
+}
+
+.sidebar a:hover {
+    background: #555
+}
+
+.menu {
+    display: none;
 }
 
 /* hero section */
@@ -388,7 +426,6 @@
     text-align: center;
     margin: 30px 30px;
     font-size: var(--fs-p);
-    /* border: 1px dashed black; */
     overflow: hidden;
 }
 
@@ -399,13 +436,20 @@
     max-width: 1920px;
     min-height: 950px;
     display: grid;
-    grid-template-columns: 0.5fr 1fr 0.25fr;
+    grid-template-columns: 0.5fr 1fr 0.5fr;
     grid-template-rows: 0.8fr 1.2fr 0.4fr;
     grid-template-areas:
     "toping toping toping"
     "left-side hex right-side"
     "footing footing footing";
     aspect-ratio: 16/9;
+}
+
+.prod-top h1 {
+    height: 100%;
+    font-size: 72px;
+    text-align: center;
+    justify-content: center;
 }
 
 .prod-top {grid-area: toping;}
@@ -425,10 +469,33 @@
 }
 
 .hex-cards {
+    position: relative;
     width: 400px;
     height: 250px;
     filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.2));
     background-color: white;
+}
+
+.hex-cards:hover {
+    cursor: pointer;
+}
+
+.hex-cards p {
+    position: absolute;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    z-index: 3;
+    font-weight: 900;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    opacity: 0;
+}
+
+.hex-cards img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 /* trainers section */
@@ -442,31 +509,48 @@
     aspect-ratio: 16/9;
 }
 
+.trainer-img > * {
+    background: black;
+    object-fit: cover;
+    max-height: 250px;
+    height: 100%;
+    width: 90%;
+    justify-content: center;
+    margin-top: 5%; 
+    filter: drop-shadow(3px 3px 3px rgb(0, 0, 0, 0.3));
+    border-radius: 5px;
+}
+
 .trainer-card  {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 3fr 0.5fr auto auto auto;
     background-color: white;
     width: min(100%, 420px);
     min-width: 0;
     height: auto;
-    min-height: 420px;
+    min-height: 550px;
     filter: drop-shadow(5px 5px 5px rgb(0, 0, 0, 0.3));
     border-radius: 8px;
 }
 
-.trainer-img {
-    background-color: black;
-    width: 100%;
-    max-width: 320px;
-    height: 100%;
-    max-height: 180px;
-    filter: drop-shadow(3px 3px 3px rgb(0, 0, 0, 0.3));
-    object-fit: cover;
-    object-position: top;
-    margin-top: 25px;
-    border-radius: 12px;
+.trainer-card p {
+    text-align: left;
+    padding: 10px 20px;
+}
+
+i.fa-solid.fa-location-dot {
+    width: 20px;
+    height: 20px;
+    padding-top: 1.5px;
+    padding-left: 0.5px;
+}
+
+i.fa-solid.fa-coins {
+    width: 20px;
+    height: 20px;
+    padding-top: 1.5px;
+    padding-left: 0.5px;
 }
 
 .train-top {
@@ -482,6 +566,25 @@
     flex-direction: row;
     justify-content: center;
     gap: 80px;
+}
+
+.trainer-card *:not(.metrics) {
+    text-align: center;
+}
+
+.metrics {
+    display: block;
+    padding: 10px 22px;
+
+}
+
+.btn-wrapper {
+    padding: 10px 0px;
+    grid-row: 6;
+}
+
+.btn-wrapper button {
+    gap: 3rem;
 }
 
 /* how it's work */
@@ -616,6 +719,24 @@
         padding: 8px 12px;
     }
 
+    .menu {
+        display: block;
+    }
+
+    .sidebar {
+        display: flex;
+        width: 22vw;
+        height: 100vh;
+        justify-content: center;
+        align-items: start;
+        padding-right: 125px;
+    }
+
+    .side-menu > * {
+        width: 40vw;
+        padding: 24px 0px;
+    }
+
     .menu,
     .logo,
     .adopt-btn {
@@ -624,7 +745,7 @@
     }
 
     .logo {
-        padding-left: 6.5rem;
+        padding-left: 7rem;
     }
 
     .nav-btn,
@@ -748,8 +869,7 @@
     .hex-cards {
         width: min(100%, 400px);
         min-width: 0;
-        height: auto;
-        min-height: 250px;
+        object-fit: cover;
     }
 
     .trainers {
@@ -766,54 +886,76 @@
         gap: 32px;
     }
 
-    .trainer-card > * {
-        border: 1px red dashed;
-    }
-
     .trainer-card {
         display: grid;
-        grid-template-columns: 0.35fr 0.65fr;
-        grid-template-rows: 0.4fr 0.4fr 0.2fr;
-        grid-template-areas:
-        "img header"
-        "img paragraph"
-        "img button";
-    }
-
-    .trainer-img {grid-area: img};
-    .btn-wrapper {grid-area: button};
-
-    .trainer-img {
-        width: 75%;
-        height: 60%;
-    }
-
-    .trainer-card {
+        align-items: stretch;
         width: min(100%, 650px);
         min-width: 0;
         height: auto;
         min-height: 200px;
+        grid-template-columns: 0.35fr 0.65fr;
+        grid-template-rows: 0.4fr 0.4fr 0.2fr;
+        grid-template-areas:
+        "image name"
+        "image des"
+        "date btn";
+    }
+
+    .trainer-img {grid-area: image};
+    .trainer-card h3 {grid-area: name};
+    .trainer-card p {grid-area: des};
+    .trainer-card small {grid-area: date};
+    .btn-wrapper {grid-area: btn};
+
+    .trainer-img {
+        width: auto;
+        height: auto;
+        object-fit: contain;
     }
 
     .trainer-card h3 {
         grid-row: 1;
+        padding-left: 24px;
+        margin-top: 10px;
+        text-align: start;
+    }
+
+    .trainer-card small {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+
+    i.fa-solid.fa-location-dot {
+        width: 20px;
+        height: 20px;
+        padding-top: 1.5px;
+        padding-left: 2.5px;
     }
 
     .trainer-card p {
         font-size: 18px;
+        padding-left: 24px;
         grid-row: 2;
+        text-align: start;
     }
 
     .train-bottom {
         display: none;
     }
 
+    .trainers * {
+        border: 1px solid red;
+    }
+
     .btn-wrapper {
-        margin-top: 0;
+        margin: 0px 0;
         display: flex;
-        justify-content: end;
+        justify-content: center;
         gap: 10px;
         padding: 24px 10px;
+        margin-bottom: 0; 
+        padding-bottom: 20px;
     }
 
     .favorite {
@@ -823,6 +965,7 @@
         height: min(100%, 50px);
         right: 0;
     }
+
     .FAQ {
         min-height: auto;
         grid-template-columns: 1fr;
@@ -894,3 +1037,5 @@
     }
 
 }
+
+

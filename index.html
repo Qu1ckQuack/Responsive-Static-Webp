@@ -18,7 +18,6 @@
             font-family: "GeistPixel";
             overflow-x: hidden;
         }
-
     </style>
 </head>
 <body>
@@ -28,7 +27,7 @@
         </div>
         <div class="logo">
             <a href="#hero">
-                <img src="/icon/web_icon.png" style="width: clamp(30px, calc(45px - 0.5vw), 45px); height: clamp(30px, calc(45px - 0.5vh), 45px);" title="scroll to the top" loading="lazy">
+                <img src="/icon/web_icon.png" style="width: clamp(30px, 45px, 45px); height: clamp(30px, 45px , 45px);" title="scroll to the top" loading="lazy">
             </a>
             <div class="space" style="display: flex; flex-direction: row; cursor: default;">
                 <h1 style="color: rgb(32, 32, 32);">MEADOW</h1>
@@ -113,18 +112,38 @@
         </span>
     </div>
     <div class="products" id="products">
-        <span class="prod-top">top</span>
-        <div class="prod-left">left</div>
-        <div class="prod-right">right</div>
+        <span class="prod-top">
+            <h1>Here's everything you should have</h1>
+        </span>
+        <div class="prod-left"></div>
+        <div class="prod-right"></div>
         <div class="prod-hex">
-                <div class="hex-cards">Animal Bed</div>
-                <div class="hex-cards">Chewing Toys</div>
-                <div class="hex-cards">Pet Cloths</div>
-                <div class="hex-cards">Plushie</div>
-                <div class="hex-cards">Foods</div>
-                <div class="hex-cards">Medicine kit</div>
+                <div class="hex-cards" id="trick">
+                    <p>Animal Bed</p>
+                    <img src="https://ae01.alicdn.com/kf/Sbd369069f1ca4b45ac3aefcec6419f00m.jpg">
+                </div>
+                <div class="hex-cards" id="trick">
+                    <p>Chewing Toys</p>
+                    <img src="https://www.petsunleashed.com.au/cdn/shop/collections/10014_LIFE_1_small_4afacc40-3103-4ec5-9279-e3bdf34e58b5.jpg?v=1710218589">
+                </div>
+                <div class="hex-cards" id="trick">
+                    <p>Pet Clothes</p>
+                    <img src="https://i.pinimg.com/736x/fa/84/c4/fa84c464c1d0574436103b7010aae724.jpg">
+                </div>
+                <div class="hex-cards" id="trick">
+                    <p>Plushie</p>
+                    <img src="https://m.media-amazon.com/images/I/51whE6TPf4L._AC_SL1001_.jpg">
+                </div>
+                <div class="hex-cards" id="trick">
+                    <p>Foods</p>
+                    <img src="https://i.pinimg.com/736x/72/9f/fc/729ffc85d9eaa4ba944aec3b666feb3f.jpg">
+                </div>
+                <div class="hex-cards" id="trick">
+                    <p>Medicine Kit</p>
+                    <img src="https://sm.mashable.com/t/mashable_me/cover/t/trail-dog-/trail-dog-first-aid-kit_rkwz.1200.jpg">
+                </div>
         </div>
-        <span class="prod-foot">foot</span>
+        <span class="prod-foot"></span>
     </div>
     <div class="trainers" id="trainers">
         <div class="train-top">
@@ -132,9 +151,20 @@
         </div>
         <div class="train-center">
             <div class="trainer-card">
-                <img class="trainer-img"><br>
+                <div class="trainer-img">
+                    <img src="images/raccoon-nobg.png">
+                </div>
                 <h3>EVELYN WHITE</h3><br>
-                <p>happy birth day</p>
+                <p>
+                    Evelyn White is a compassionate and experienced pet tamer who believes every animal deserves patience, trust,
+                    and understanding. With a gentle approach and a deep love for pets, she helps animals build confidence,
+                    learn positive behaviors, and form lasting bonds with their owners.
+                </p>
+                <div class="metrics">
+                    <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i> 4.8<br>
+                    <i class="fa-solid fa-location-dot"></i> Ecuador Azuay<br>
+                    <i class="fa-solid fa-coins"></i> 20-35$/hr
+                </div>
                 <div class="btn-wrapper">
                     <button id="favorite" class="favorite-btn" title="Add to favorite list">
                         <i id="star" class="fa-regular fa-star" style="font-size: 18px;"></i>
@@ -143,9 +173,22 @@
                 </div>
             </div>
             <div class="trainer-card">
-                <img class="trainer-img"><br>
-                <h3>Jimmothy</h3><br>
-                <p>happy birth day</p>
+                <div class="trainer-img">
+                    <img src="images/hussai.png"><br>
+                </div>
+                <h3>LUCAS CARTER</h3><br>
+                <p>
+                    Lucas Carter is a dedicated pet tamer with years of experience
+                    in obedience training and behavior improvement. Using positive reinforcement
+                    and personalized training methods, he helps pets become well-mannered, confident companions
+                    while strengthening the bond between animals and their owners.
+
+                </p>
+                <div class="metrics">
+                    <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i> 4.7<br>
+                    <i class="fa-solid fa-location-dot"></i> US State: Montana<br>
+                    <i class="fa-solid fa-coins"></i> 40-53$/hr
+                </div>
                 <div class="btn-wrapper">
                     <button id="favorite" class="favorite-btn" title="Add to favorite list">
                         <i id="star" class="fa-regular fa-star" style="font-size: 18px;" alt="add to faviorite"></i>
@@ -154,9 +197,20 @@
                 </div>
             </div>
             <div class="trainer-card">
-                <img class="trainer-img"><br>
+                <div class="trainer-img">
+                    <img class="trainer-img" src="images/bunny.png"><br>
+                </div>
                 <h3>NOAH BROWN</h3><br>
-                <p>happy birth day</p>
+                <p>
+                    Ethan Brown is an experienced pet tamer dedicated to helping pets develop good behavior
+                    through patience, consistency, and positive reinforcement. His calm, personalized training approach
+                    builds trust, improves obedience, and helps every pet become a happy, confident member of the family.
+                </p>
+                <div class="metrics">
+                    <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i> 4.5<br>
+                    <i class="fa-solid fa-location-dot"></i> US State: Georgia<br>
+                    <i class="fa-solid fa-coins"></i> 23-32$/hr
+                </div>
                 <div class="btn-wrapper">
                     <button id="favorite" class="favorite-btn" title="Add to favorite list">
                         <i id="star" class="fa-regular fa-star" style="font-size: 18px;"></i>
@@ -230,6 +284,14 @@
             <p>Care guides</p>
             <p>Returns policy</p>
         </div>
+    <aside class="sidebar" id="sidebar">
+        <div class="side-menu">
+            <a href="Home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#trainers">Trainers</a>
+            <a href="#cta">Contract</a>
+        </div>
+    </aside>
     </div>
     <script src="script.js"></script>
 </body>

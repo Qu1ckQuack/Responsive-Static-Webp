@@ -21,3 +21,14 @@ button.forEach(button => {
         star.classList.toggle("fa-solid");
     })
 })
+
+const menu = document.getElementById("burger");
+const sidebar = document.getElementById("sidebar");
+
+menu.addEventListener("click", () => {
+    sidebar.classList.toggle("active");
+    menu.classList.toggle("fa-bars");
+    menu.classList.toggle("fa-xmark")
+})
+
+
