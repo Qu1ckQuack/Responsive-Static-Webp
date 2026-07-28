@@ -4,20 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exotic site</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
     <link
         rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <style>
         @font-face {
             font-family: "GeistPixel";
-            src: url("/fonts/GeistPixel.ttf") format("truetype")
+            src: url("/font/GeistPixel.ttf") format("truetype")
         }
 
         body {
             font-family: "GeistPixel";
             overflow-x: hidden;
         }
+
     </style>
 </head>
 <body>
@@ -27,7 +28,7 @@
         </div>
         <div class="logo">
             <a href="#hero">
-                <img src="/icon/web_icon.png" style="width: clamp(30px, 45px, 45px); height: clamp(30px, 45px , 45px);" title="scroll to the top" loading="lazy">
+                <img src="/icon/web_icon.png" style="width: clamp(30px, 45px, 45px); height: clamp(30px, 45px , 45px);" title="scroll to the top">
             </a>
             <div class="space" style="display: flex; flex-direction: row; cursor: default;">
                 <h1 style="color: rgb(32, 32, 32);">MEADOW</h1>
@@ -61,13 +62,13 @@
         <div class="right-hero">
             <section class="animals">
                 <div class="box">
-                    <img src="images/hussai.png" class="husky" loading="lazy">
+                    <img src="images/hussai.png" class="husky">
                 </div>
                 <div class="box">
-                    <img src="images/bunny.png" class="bunny" loading="lazy">
+                    <img src="images/bunny.png" class="bunny">
                 </div>
                 <div class="box">
-                    <img src="images/raccoon-nobg.png" class="raccoon" loading="lazy">
+                    <img src="images/raccoon-nobg.png" class="raccoon">
                 </div>
             </section>
         </div>
@@ -78,32 +79,63 @@
         <span class="content">
                 <div class="card">
                     <div class="img-container">
-                        <img src="/images/panda.png" loading="lazy"><br>
+                        <img src="/images/panda.png"><br>
+                    </div><br>
+                    <div class="color-box">
+                        <input type="radio" name="c1" id="c1-black" hidden checked>
+                        <label style="background-color: rgba(0, 0, 0, 0.8);" for="c1-black"></label>
+                        <input type="radio" name="c1" id="c1-brown" hidden>
+                        <label style="background-color: brown;" for="c1-brown"></label>
                     </div>
-                     <div class="text-box">
-                        <h3>???</h3>
-                        <p>He isn't destinate to be dragon warrior. Due to lack of skills.</p>
-                     </div>
+                    <div class="text-box">
+                        <p><i class="fa-solid fa-tag"></i> Panda</p>
+                        <p><i class="fa-solid fa-store"></i> PawHaven Market</p>
+                        <p><i class="fa-solid fa-location"></i> 245 Maple Avenue, Brookside, Oregon, USA</p>
+                        <p><i class="fa-solid fa-dollar"></i> 24,000 - 30,000</p>
+                    </div>
                      <button class="card-btn">enquire about adoption</button>
                 </div>
                 <div class="card">
                     <div class="img-container">
-                        <img src="/images/kim.png" loading="lazy">
+                        <img src="/images/kim.png">
+                    </div><br>
+                    <div class="color-box">
+                        <input type="radio" name="c2" id="c2-orange" hidden checked>
+                        <label style="background-color: orange;" for="c2-orange"></label>
+                        <input type="radio" name="c2" id="c2-smoke" hidden>
+                        <label style="background-color: rgba(245, 213, 154, 0.96);" for="c2-smoke"></label>
+                        <input type="radio" name="c2" id="c2-black" hidden>
+                        <label style="background-color: black;" for="c2-black"></label>
+                        <input type="radio" name="c2" id="c2-white" hidden>
+                        <label style="background-color: white;" for="c2-white"></label>
                     </div>
                     <div class="text-box"">
-                        <h3>Kim</h3>
-                        <p style="text-align: justify;">Female fox doesn't loyal to their mate, She could dump your lil guy any moment she want.</p>
+                        <p><i class="fa-solid fa-tag"></i> Fox</p>
+                        <p><i class="fa-solid fa-store"></i> Whisker & Tail Co.</p>
+                        <p><i class="fa-solid fa-location"></i> 18 Oak Street, Greenfield, Colorado, USA</p>
+                        <p><i class="fa-solid fa-dollar"></i> 1,200 - 2,600</p>
                     </div>
                     <button class="card-btn">enquire about adoption</button>
                 </div>
                 <div class="card">
                     <div class="img-container">
-                        <img src="/images/diamond.png" loading="lazy">
+                        <img src="/images/diamond.png">
+                    </div><br>
+                    <div class="color-box">
+                        <input type="radio" name="c3" id="c3-original" hidden checked>
+                        <label style="background-color: rgba(0, 0, 0, 0.8);" for="c3-original"></label>
+                        <input type="radio" name="c3" id="c3-champagne" hidden>
+                        <label style="background-color: rgba(237, 168, 115, 0.796);" for="c3-champagne"></label>
+                        <input type="radio" name="c3" id="c3-albino" hidden>
+                        <label style="background-color: rgb(246, 219, 223);" for="c3-albino"></label>
                     </div>
                     <div class="text-box">
-                    <h3>Diamond</h3>
-                    <p>Emotional support raccoon currently working at BU-cafe.</p>
+                        <p><i class="fa-solid fa-tag"></i> Raccoon</p>
+                        <p><i class="fa-solid fa-store"></i> Happy Paws Depot</p>
+                        <p><i class="fa-solid fa-location"></i> 102 Harbor Road, Sunnyvale, Florida, USA</p>
+                        <p><i class="fa-solid fa-dollar"></i> 1,500 - 2,300</p>
                     </div>
+                    <div class="gender-box"></div>
                     <button class="card-btn">enquire about adoption</button>
                 </div>
         </span>
@@ -154,7 +186,7 @@
                 <div class="trainer-img">
                     <img src="images/raccoon-nobg.png">
                 </div>
-                <h3>EVELYN WHITE</h3><br>
+                <h3>EVELYN WHITE</h3>
                 <p>
                     Evelyn White is a compassionate and experienced pet tamer who believes every animal deserves patience, trust,
                     and understanding. With a gentle approach and a deep love for pets, she helps animals build confidence,
@@ -167,7 +199,7 @@
                 </div>
                 <div class="btn-wrapper">
                     <button id="favorite" class="favorite-btn" title="Add to favorite list">
-                        <i id="star" class="fa-regular fa-star" style="font-size: 18px;"></i>
+                        <i id="mark" class="fa-regular fa-bookmark" style="font-size: 18px;"></i>
                     </button>
                     <button class="hire-btn"><strong>Hire</strong></button>
                 </div>
@@ -176,7 +208,7 @@
                 <div class="trainer-img">
                     <img src="images/hussai.png"><br>
                 </div>
-                <h3>LUCAS CARTER</h3><br>
+                <h3>LUCAS CARTER</h3>
                 <p>
                     Lucas Carter is a dedicated pet tamer with years of experience
                     in obedience training and behavior improvement. Using positive reinforcement
@@ -191,7 +223,7 @@
                 </div>
                 <div class="btn-wrapper">
                     <button id="favorite" class="favorite-btn" title="Add to favorite list">
-                        <i id="star" class="fa-regular fa-star" style="font-size: 18px;" alt="add to faviorite"></i>
+                        <i id="mark" class="fa-regular fa-bookmark" style="font-size: 18px;" alt="add to faviorite"></i>
                     </button>
                     <button class="hire-btn"><strong>Hire</strong></button>
                 </div>
@@ -200,7 +232,7 @@
                 <div class="trainer-img">
                     <img class="trainer-img" src="images/bunny.png"><br>
                 </div>
-                <h3>NOAH BROWN</h3><br>
+                <h3>NOAH BROWN</h3>
                 <p>
                     Ethan Brown is an experienced pet tamer dedicated to helping pets develop good behavior
                     through patience, consistency, and positive reinforcement. His calm, personalized training approach
@@ -213,7 +245,7 @@
                 </div>
                 <div class="btn-wrapper">
                     <button id="favorite" class="favorite-btn" title="Add to favorite list">
-                        <i id="star" class="fa-regular fa-star" style="font-size: 18px;"></i>
+                        <i id="mark" class="fa-regular fa-bookmark" style="font-size: 18px;"></i>
                     </button>
                     <button  class="hire-btn"><strong>Hire</strong></button>
                 </div>

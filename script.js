@@ -14,11 +14,11 @@ const button = document.querySelectorAll(".favorite-btn");
 
 button.forEach(button => {
     button.addEventListener("click", () => {
-        const star = button.querySelector("#star");
+        const mark = button.querySelector("#mark");
 
-        console.log(star)
-        star.classList.toggle("fa-regular");
-        star.classList.toggle("fa-solid");
+        console.log(mark)
+        mark.classList.toggle("fa-regular");
+        mark.classList.toggle("fa-solid");
     })
 })
 
